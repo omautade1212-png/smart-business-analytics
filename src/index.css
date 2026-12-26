@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --sbap-bg-main: #F8FAFC;
+  --sbap-bg-card: #FFFFFF;
+  --sbap-text-primary: #0F172A;
+  --sbap-text-secondary: #64748B;
+  --sbap-accent-primary: #4F46E5;
+  --sbap-accent-secondary: #6366F1;
+  --sbap-accent-soft: #EEF2FF;
+  --sbap-border: #E2E8F0;
+  --sbap-shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -12px rgba(79, 70, 229, 0.08);
+  --sbap-shadow-elevated: 0 4px 12px rgba(15, 23, 42, 0.05), 0 18px 36px -16px rgba(79, 70, 229, 0.14);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--sbap-bg-main);
+    color: var(--sbap-text-primary);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--sbap-bg-main);
+    color: var(--sbap-text-primary);
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Unified SaaS card surfaces across all four pages */
+.saas-card {
+  background-color: var(--sbap-bg-card);
+  border: 1px solid var(--sbap-border);
+  box-shadow: var(--sbap-shadow-card);
+}
+
+.saas-card-interactive {
+  background-color: var(--sbap-bg-card);
+  border: 1px solid var(--sbap-border);
+  box-shadow: var(--sbap-shadow-card);
+  transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.saas-card-interactive:hover {
+  border-color: #CBD5E1;
+  box-shadow: var(--sbap-shadow-elevated);
+}
+
+.saas-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(99, 102, 241, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 102, 241, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(2deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 12s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,958 @@
+# PROJECT: SMART BUSINESS ANALYTICS PLATFORM
+# COMPLETE FRONTEND UI/UX TRANSFORMATION
+
+Act as a Senior Frontend Architect, Professional SaaS UI/UX Designer, Motion Graphics Engineer, GSAP Specialist, and 3D Web Experience Developer.
+
+I want to transform the frontend of my existing Smart Business Analytics Platform into a premium, modern, visually impressive, and highly user-friendly SaaS application.
+
+My application already has four main sections:
+
+1. Home
+2. Dashboard
+3. Upload Data
+4. History
+
+The core business analytics functionality is already implemented.
+
+Now I want to focus on upgrading the complete frontend experience.
+
+I specifically want to use:
+
+- Framer Motion / Motion for React.
+- GSAP (GreenSock Animation Platform).
+- GSAP ScrollTrigger.
+- A lightweight 3D background experience.
+- Beautiful animated data visualizations.
+- Smooth page transitions.
+- Consistent visual design across all four pages.
+
+IMPORTANT:
+
+Do not rebuild my application.
+
+Do not rewrite the existing business analytics engine.
+
+Do not modify existing calculations, uploaded datasets, data structures, or business logic.
+
+This is primarily a frontend design and animation transformation.
+
+==================================================
+1. COMPLETE DESIGN VISION
+==================================================
+
+Create a premium SaaS-style business intelligence platform.
+
+Design inspiration:
+
+Modern business analytics products with elegant interfaces, interactive charts, subtle 3D depth, premium typography, and smooth motion design.
+
+The design should communicate:
+
+- Intelligence.
+- Business growth.
+- Data visualization.
+- Professionalism.
+- Clarity.
+- Trust.
+- Modern technology.
+
+The website must look like a real software product developed by a professional SaaS company.
+
+Do not make the interface excessively colorful or overloaded.
+
+The design must remain clean, minimal, attractive, and easy to understand.
+
+==================================================
+2. GLOBAL COLOR AND DESIGN SYSTEM
+==================================================
+
+Use the following color palette as the foundation.
+
+MAIN BACKGROUND:
+#F8FAFC
+
+CARD BACKGROUND:
+#FFFFFF
+
+PRIMARY TEXT:
+#0F172A
+
+SECONDARY TEXT:
+#64748B
+
+PRIMARY ACCENT:
+#4F46E5
+
+SECONDARY ACCENT:
+#6366F1
+
+SOFT PURPLE:
+#EEF2FF
+
+BORDER:
+#E2E8F0
+
+Use:
+
+- White and light grey surfaces.
+- Subtle indigo and violet gradients.
+- Soft blue ambient lighting.
+- Elegant borders.
+- Refined shadows.
+- Beautiful rounded cards.
+- Premium typography.
+- Consistent spacing.
+- Subtle glass effects where appropriate.
+
+The main website background must remain predominantly white or very light.
+
+Do not introduce large dark backgrounds throughout the website.
+
+Maintain strong text contrast and accessibility.
+
+Create reusable design tokens for colors, shadows, border radius, spacing, and typography.
+
+==================================================
+3. MOST IMPORTANT: CONNECT ALL FOUR PAGES VISUALLY
+==================================================
+
+My biggest requirement is that all four pages must feel like ONE connected application.
+
+Currently, I do not want individual pages to look like separate websites with different visual styles.
+
+Create a unified design system across:
+
+- Home.
+- Dashboard.
+- Upload Data.
+- History.
+
+IMPLEMENT:
+
+A. SHARED BACKGROUND ENVIRONMENT
+
+Create one consistent background atmosphere.
+
+Use:
+
+- Soft animated white-to-lavender gradients.
+- Very subtle blue and purple ambient lighting.
+- Floating abstract 3D elements.
+- Fine technological patterns.
+- Soft radial light effects.
+- Subtle depth and perspective.
+
+The background must maintain visual continuity when users navigate between pages.
+
+B. SHARED NAVIGATION
+
+Preserve the existing navigation structure:
+
+Home | Dashboard | Upload Data | History
+
+Improve the existing navigation visually with:
+
+- Elegant active navigation indicator.
+- Smooth animated underline.
+- Subtle hover effects.
+- Consistent typography.
+- Refined spacing.
+- Smooth transitions.
+
+Use a shared active-navigation animation, such as a shared layout indicator, where appropriate.
+
+C. SHARED COMPONENT DESIGN
+
+All pages must use consistent:
+
+- Headers.
+- Background lighting.
+- Card styles.
+- Button styles.
+- Input styles.
+- Border styles.
+- Shadows.
+- Typography.
+- Animation timing.
+- Interaction patterns.
+
+D. CONTINUOUS PAGE EXPERIENCE
+
+When users navigate from Home to Dashboard, Upload Data, or History, the background atmosphere should remain visually consistent.
+
+Do not suddenly change the entire background color or introduce unrelated decorative elements on another page.
+
+Keep all four pages visually connected.
+
+==================================================
+4. PROFESSIONAL 3D BACKGROUND EXPERIENCE
+==================================================
+
+This is one of my highest priorities.
+
+I want a beautiful and subtle 3D background across my website.
+
+Create a modern abstract 3D environment using:
+
+- Floating translucent spheres.
+- Soft gradient orbs.
+- Layered geometric shapes.
+- Subtle glowing rings.
+- Thin curved lines.
+- Gentle depth and perspective.
+- Very subtle floating particles.
+- Soft lighting effects.
+
+The visual appearance should be similar to a premium AI-powered analytics product.
+
+IMPORTANT BACKGROUND REQUIREMENTS:
+
+1. Keep the main background white or #F8FAFC.
+2. Use light purple, blue, and indigo as decorative accents.
+3. Make 3D objects subtle and elegant.
+4. Use gentle floating movement.
+5. Use different depths to create a layered appearance.
+6. Keep decorative elements behind all content.
+7. Never allow background effects to block buttons, inputs, charts, or navigation.
+8. Use pointer-events: none for decorative overlays.
+9. Avoid unnecessary visual distractions.
+
+TECHNICAL IMPLEMENTATION:
+
+First inspect the existing dependencies.
+
+Prefer a lightweight implementation.
+
+Use CSS 3D transforms for simple decorative shapes.
+
+If a real 3D environment is beneficial, use a lightweight Three.js implementation with a small number of procedural geometries.
+
+Do not introduce large external 3D assets or unnecessary dependencies.
+
+Keep the background component reusable across all four routes.
+
+Use one consistent ambient environment rather than creating four unrelated background designs.
+
+When navigating between pages, maintain background continuity.
+
+For the Dashboard and Upload Data pages, reduce decorative effects to keep data and forms highly readable.
+
+For mobile devices, use a simpler and lighter background implementation.
+
+Provide a static CSS fallback if WebGL is unavailable.
+
+Respect prefers-reduced-motion.
+
+==================================================
+5. ANIMATION ENGINE: FRAMER MOTION + GSAP
+==================================================
+
+I specifically want Framer Motion and GSAP ScrollTrigger to work together.
+
+Inspect the current package.json and existing dependencies first.
+
+A. FRAMER MOTION / MOTION FOR REACT
+
+Use Motion for React for:
+
+- React component entrance animations.
+- Page transitions.
+- Card hover effects.
+- Button interactions.
+- Navigation indicator animations.
+- Animated layout changes.
+- Expand and collapse transitions.
+- Modal or confirmation transitions.
+- Small interactive UI movements.
+
+Use the compatible package and import syntax appropriate for the existing project.
+
+If the project already uses framer-motion, preserve the working setup unless a migration is genuinely necessary.
+
+Do not perform unnecessary package migrations.
+
+B. GSAP AND SCROLLTRIGGER
+
+Use GSAP for:
+
+- Scroll-triggered section reveals.
+- Staggered content animations.
+- Subtle 3D background movements.
+- Scroll-based parallax.
+- Large coordinated timeline animations.
+- Selected decorative mask-reveal transitions.
+
+Register GSAP plugins correctly.
+
+Use GSAP context or the React useGSAP hook for proper lifecycle management.
+
+Clean up animations and ScrollTrigger instances when components unmount.
+
+C. AVOID ANIMATION CONFLICTS
+
+Very important:
+
+Do not let Framer Motion and GSAP animate the same DOM element's transform or opacity at the same time.
+
+Assign clear responsibilities:
+
+- Motion controls React-based UI interactions.
+- GSAP controls selected scroll animations and decorative background motion.
+- CSS handles simple hover and focus transitions.
+
+Do not create duplicate animation systems for the same component.
+
+==================================================
+6. PAGE TRANSITIONS
+==================================================
+
+Implement premium transitions between all four pages.
+
+Use a combination of:
+
+- Fade / cross-dissolve.
+- Slide / push.
+- Clip-path wipe.
+- Mask reveal.
+- Shared-element layout transitions.
+
+Suggested behavior:
+
+When a user navigates to another page:
+
+1. Current page fades smoothly.
+2. The new page enters with a slight upward slide.
+3. The heading appears with a subtle stagger.
+4. Main content panels reveal smoothly.
+5. The shared background remains visually consistent.
+
+Keep transitions around 300–500 milliseconds.
+
+Avoid aggressive zooms and large movements.
+
+Use the existing routing system.
+
+Do not break browser back and forward navigation.
+
+Do not introduce a new router unnecessarily.
+
+==================================================
+7. HOME PAGE – PREMIUM LANDING PAGE
+==================================================
+
+Upgrade the homepage to make it visually impressive and clearly connected to the other three pages.
+
+The homepage should communicate what users can do inside the platform.
+
+A. HERO SECTION
+
+Create an elegant, modern hero area.
+
+Suggested heading:
+
+"Understand Your Numbers. Grow Your Business."
+
+Suggested description:
+
+"Transform your sales and expense data into meaningful business performance insights with a powerful analytics dashboard."
+
+Add clear buttons:
+
+"Explore Dashboard"
+
+"Upload Your Data"
+
+The buttons must navigate to the existing Dashboard and Upload Data pages.
+
+Add subtle animated typography.
+
+Use a beautiful 3D visual background.
+
+B. PLATFORM WORKFLOW SECTION
+
+Create a visually attractive section connecting the three main application workflows.
+
+01 – Upload Data
+
+Import sales and expense spreadsheets.
+
+02 – Business Dashboard
+
+Understand your revenue, expenses, sales performance, and business metrics.
+
+03 – Analysis History
+
+Save and revisit previous business reports.
+
+Display these as three connected stages using a subtle animated connecting line or directional visual.
+
+Make the section visually communicate that all pages belong to one continuous workflow.
+
+The cards should be clickable and navigate to the corresponding existing pages.
+
+C. CORE CAPABILITIES
+
+Show the existing major capabilities:
+
+- Sales Performance Analytics.
+- Expense Analytics.
+- Business KPI Dashboard.
+- Historical Business Reports.
+
+Use elegant icon cards and subtle animations.
+
+Do not add the removed AI Business Insights feature.
+
+D. DASHBOARD PREVIEW
+
+Show an attractive preview of the actual business dashboard design.
+
+Use existing demo data only if already available and clearly label it as demonstration data.
+
+When actual user data is available, do not replace it with hardcoded sample metrics.
+
+E. FINAL CTA
+
+Headline:
+
+"Make Better Business Decisions With Clear Data."
+
+Button:
+
+"Start Analyzing"
+
+Navigate to the existing Upload Data page.
+
+Preserve the current brand identity and website logo.
+
+==================================================
+8. DASHBOARD PAGE – MOST IMPORTANT DATA VISUALIZATION EXPERIENCE
+==================================================
+
+The Dashboard must become one of the most visually impressive parts of this application.
+
+Currently, the dashboard displays business metrics and graphs after users upload their data.
+
+I want to significantly improve the visual presentation of those charts while preserving all actual calculations.
+
+A. KPI CARDS
+
+Upgrade the existing KPI cards.
+
+Display the existing available business metrics, such as:
+
+- Total Revenue.
+- Total Recorded Expenses.
+- Profitability Metrics, when sufficient data exists.
+- Total Orders.
+- Average Order Value, when available.
+
+Design requirements:
+
+- Premium white cards.
+- Soft shadows.
+- Rounded corners.
+- Subtle 3D depth.
+- Attractive icons.
+- Large readable numbers.
+- Subtle gradient accents.
+- Smooth hover elevation.
+- Animated number transitions when actual data changes.
+
+Do not change the KPI calculation formulas.
+
+Do not display unavailable metrics as fake values.
+
+B. REVENUE TREND CHART
+
+Make the existing revenue chart more visually appealing.
+
+Design:
+
+- Smooth gradient area chart.
+- Elegant animated line.
+- Subtle gradient fill below the line.
+- Clean axes.
+- Minimal grid lines.
+- Attractive tooltip.
+- Responsive design.
+- Readable date labels.
+
+C. EXPENSE ANALYSIS CHART
+
+Enhance the existing expense visualization.
+
+Use:
+
+- Modern horizontal bar charts or elegant vertical bar charts.
+- Gradient-colored bars.
+- Smooth entrance animations.
+- Clear expense category labels.
+- Interactive tooltips.
+- Percentage or value indicators where appropriate.
+
+D. PRODUCT PERFORMANCE CHART
+
+Create an elegant visual comparison of existing product or service performance.
+
+Use:
+
+- Animated horizontal bars.
+- Product ranking indicators.
+- Clear sales values.
+- Attractive tooltips.
+- Subtle stagger animations.
+
+E. CATEGORY PERFORMANCE
+
+Make the existing category analytics more engaging.
+
+Use an appropriate chart such as:
+
+- Donut chart.
+- Horizontal bar chart.
+- Category distribution chart.
+
+Use subtle chart animations and clear legends.
+
+F. CHART INTERACTIONS
+
+Add:
+
+- Hover tooltips.
+- Smooth data transitions.
+- Responsive chart resizing.
+- Clear axis labels.
+- Proper currency formatting.
+- Empty data states.
+- Loading states.
+
+Use the existing chart library wherever possible.
+
+If Recharts is already being used, improve its visual styling and animation configuration instead of replacing it unnecessarily.
+
+G. ANIMATE CHARTS WHEN DATA IS UPLOADED
+
+This is particularly important.
+
+When users upload new Sales or Expenses data:
+
+- Dashboard metrics should update using the existing calculation engine.
+- Charts should transition smoothly to the new actual data.
+- Bars should animate into their updated positions.
+- Lines and areas should transition naturally.
+- KPI values should update with subtle number animations.
+
+Do not use fake data to create an animation.
+
+All chart values must come from the actual uploaded business datasets.
+
+Do not change the original numerical values or calculations just to make graphs look better.
+
+==================================================
+9. UPLOAD DATA PAGE – PREMIUM INTERACTION DESIGN
+==================================================
+
+Keep the existing Sales Data and Expenses Data upload interface.
+
+Improve its frontend appearance.
+
+A. UPLOAD CARDS
+
+Add:
+
+- Premium drag-and-drop cards.
+- Elegant upload icon containers.
+- Subtle borders.
+- Soft shadows.
+- Smooth hover transitions.
+- Drag-over animated highlights.
+- Professional selected-file states.
+
+B. UPLOAD INTERACTIONS
+
+When users select a file:
+
+- Show filename.
+- Show file size.
+- Show file type.
+- Display smooth loading feedback.
+- Display processing status.
+- Transition into a successful preview state when processing actually completes.
+
+C. SPREADSHEET PREVIEW
+
+Improve the existing data preview table.
+
+Use:
+
+- Clean table design.
+- Sticky column headers where appropriate.
+- Clear row spacing.
+- Subtle hover highlighting.
+- Responsive layout.
+- Smooth preview appearance.
+
+D. COLUMN MAPPING
+
+Improve the visual organization of column mapping controls.
+
+Use compact and readable input components with smooth focus states.
+
+E. VALIDATION STATES
+
+Use polished visual states for:
+
+- Valid data.
+- Missing columns.
+- Invalid records.
+- Duplicate records.
+- Empty files.
+- Unsupported formats.
+
+Do not change the actual validation logic.
+
+F. TEMPLATE BUTTONS
+
+Preserve the existing Sales Template and Expenses Template downloads.
+
+Only improve their visual appearance.
+
+IMPORTANT:
+
+The existing CSV/XLSX file upload, parsing, drag-and-drop, column mapping, and validation must remain fully operational.
+
+==================================================
+10. HISTORY PAGE – PROFESSIONAL REPORT MANAGEMENT
+==================================================
+
+Upgrade the existing History page.
+
+Preserve all existing stored records and operations.
+
+Improve the following visually:
+
+- History heading.
+- Saved report cards or table.
+- Search bar.
+- Sorting controls.
+- Revenue and expense summaries.
+- Report dates.
+- View Report button.
+- Delete button.
+- Rename interaction.
+- Clear All History confirmation.
+- Empty history state.
+
+Use:
+
+- Premium white cards.
+- Subtle indigo accents.
+- Soft shadows.
+- Attractive score or metric displays where applicable.
+- Smooth hover interactions.
+- Elegant entrance animations.
+
+When the user opens an old report:
+
+- Use a smooth page or panel transition.
+- Display the historical report with its original saved values.
+- Keep a clear "Viewing Historical Report" indicator.
+- Preserve the Back to History functionality.
+
+Do not change the storage or historical data logic.
+
+==================================================
+11. SCROLL ANIMATIONS WITH GSAP SCROLLTRIGGER
+==================================================
+
+I want professional scroll-based animations throughout the application.
+
+Implement:
+
+A. SECTION ENTRANCE
+
+- Fade-in.
+- Slide-up.
+- Staggered cards.
+- Clip-path mask reveal.
+- Subtle scale transitions.
+
+B. SCROLL-BASED BACKGROUND
+
+Use subtle parallax for decorative background elements.
+
+Background elements should move slowly and naturally relative to scrolling.
+
+C. DASHBOARD CHART REVEALS
+
+When chart sections enter the viewport:
+
+- Chart container fades in.
+- Bars reveal gradually.
+- Chart lines animate naturally.
+- Legends enter subtly.
+- KPI groups appear with staggered movement.
+
+D. UPWARD AND DOWNWARD SCROLL
+
+All reveal animations must behave correctly when users scroll in both directions.
+
+Use appropriate ScrollTrigger toggleActions and lifecycle handling.
+
+Do not set all reveals to play only once.
+
+Allow animations to replay on re-entry where appropriate.
+
+Avoid flickering, permanent hidden states, and duplicate triggers.
+
+E. DYNAMIC LAYOUT UPDATES
+
+When dashboard content changes after new data is uploaded, refresh ScrollTrigger measurements when the layout has actually settled.
+
+Do not call refresh on every React render.
+
+Preserve natural browser scrolling.
+
+Do not hijack the page scrollbar.
+
+==================================================
+12. RESPONSIVE DESIGN
+==================================================
+
+The website must look excellent on:
+
+- Large desktop.
+- Standard desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+On mobile:
+
+- Keep navigation usable.
+- Stack cards properly.
+- Make tables horizontally accessible where needed.
+- Make charts responsive.
+- Reduce 3D background complexity.
+- Reduce large parallax effects.
+- Avoid large animation movements.
+- Prevent horizontal page overflow.
+
+Do not make the desktop effects negatively affect mobile performance.
+
+==================================================
+13. PERFORMANCE AND ACCESSIBILITY
+==================================================
+
+Requirements:
+
+- Use transforms and opacity for most animations.
+- Avoid unnecessarily animating layout properties.
+- Avoid multiple full-screen WebGL scenes.
+- Reuse one lightweight background environment.
+- Prevent excessive GSAP timelines.
+- Clean up every animation and observer.
+- Use proper React lifecycle management.
+- Avoid memory leaks.
+- Avoid unnecessary dependencies.
+- Avoid excessive particle effects.
+- Use lazy loading where appropriate.
+- Respect prefers-reduced-motion.
+- Keep the website usable if animations are disabled.
+
+Never allow a decorative animation to block user interaction.
+
+All functional content must remain accessible and readable.
+
+==================================================
+14. STRICT SCOPE: PRESERVE INTERNAL APPLICATION FUNCTIONALITY
+==================================================
+
+THIS IS MY MOST IMPORTANT REQUIREMENT.
+
+My existing application already contains important working functionality.
+
+I want the FRONTEND VISUAL EXPERIENCE improved.
+
+DO NOT MODIFY:
+
+- CSV file upload logic.
+- XLSX file upload logic.
+- Drag-and-drop data processing.
+- File validation.
+- Spreadsheet parsing.
+- Column detection.
+- Manual column mapping logic.
+- Business data processing.
+- Revenue calculations.
+- Expense calculations.
+- Profit calculations.
+- Order calculations.
+- Average Order Value calculations.
+- Dashboard data transformations.
+- Chart data sources.
+- Date filtering logic.
+- History persistence.
+- Historical report calculations.
+- Rename functionality.
+- Delete functionality.
+- Existing application routes.
+- Existing browser storage.
+- Existing backend APIs.
+- Existing application data structures.
+
+DO NOT:
+
+- Add AI Business Insights again.
+- Add Gemini or Claude AI functionality.
+- Add unnecessary application modules.
+- Replace actual business metrics with sample data.
+- Modify calculation formulas.
+- Remove existing controls.
+- Change existing action handlers.
+- Rebuild the backend.
+- Rewrite the whole application.
+
+Use the existing application state, data, calculations, and API connections.
+
+Only improve the presentation layer.
+
+If an existing component combines UI and business logic, carefully isolate the visual changes without breaking its logic.
+
+==================================================
+15. IMPLEMENTATION STRATEGY
+==================================================
+
+Before modifying the application:
+
+1. Inspect the complete project structure.
+2. Inspect package.json.
+3. Identify the existing animation libraries.
+4. Identify the existing routing mechanism.
+5. Identify the existing chart library.
+6. Inspect the Home, Dashboard, Upload Data, and History components.
+7. Identify the shared layout and global styles.
+8. Identify the data flow between Upload Data and Dashboard.
+9. Identify the persistent History data implementation.
+
+Then implement the improvements in this order:
+
+STAGE 1:
+Create a unified design system and global background environment.
+
+STAGE 2:
+Implement shared navigation and page transitions.
+
+STAGE 3:
+Upgrade the Home page with a unified 3D atmosphere and connected workflow.
+
+STAGE 4:
+Upgrade the Dashboard KPI cards and data visualizations.
+
+STAGE 5:
+Upgrade Upload Data interface and spreadsheet preview.
+
+STAGE 6:
+Upgrade History page and report interactions.
+
+STAGE 7:
+Implement GSAP ScrollTrigger animations and Motion interactions.
+
+STAGE 8:
+Optimize responsiveness, accessibility, and performance.
+
+STAGE 9:
+Run all existing application workflows and verify they remain functional.
+
+Do not perform unnecessary dependency replacement or package migration.
+
+==================================================
+16. FINAL TESTING REQUIREMENTS
+==================================================
+
+Verify the following:
+
+HOME:
+- Home page loads correctly.
+- Navigation works.
+- All workflow cards navigate to the correct existing pages.
+- 3D background is visible and subtle.
+- Hero animations work.
+- Background remains visually connected to other pages.
+
+DASHBOARD:
+- Actual uploaded revenue is displayed.
+- Actual recorded expenses are displayed.
+- Existing KPI formulas remain unchanged.
+- Revenue chart displays actual data.
+- Expense chart displays actual data.
+- Product and category charts display actual data.
+- Charts transition smoothly when data updates.
+- Empty dashboard states work correctly.
+
+UPLOAD DATA:
+- CSV upload works.
+- XLSX upload works.
+- Drag-and-drop works.
+- Browse Files works.
+- File validation works.
+- Column mapping works.
+- Spreadsheet previews display actual data.
+- Template downloads work.
+
+HISTORY:
+- Existing saved reports remain available.
+- View Report works.
+- Rename works.
+- Delete works.
+- Clear All History works.
+- Historical data remains unchanged.
+
+ANIMATIONS:
+- Page transitions work.
+- Motion animations work.
+- GSAP ScrollTrigger works.
+- Scroll-down animations work.
+- Scroll-up animations work.
+- No animation conflicts occur.
+- No hidden content remains hidden.
+- Cleanup works during page navigation.
+- Reduced-motion preferences work.
+
+Finally, verify that no internal business functionality has been changed.
+
+==================================================
+FINAL EXPECTATION
+==================================================
+
+I want my Smart Business Analytics Platform to look like a premium, modern, professional SaaS product.
+
+All four pages should feel like one connected application.
+
+The website should include:
+
+- A beautiful white 3D background.
+- Elegant ambient lighting.
+- Premium typography.
+- Smooth Framer Motion transitions.
+- GSAP ScrollTrigger animations.
+- Creative interactive business charts.
+- Animated KPI cards.
+- Attractive spreadsheet upload interface.
+- Elegant history report management.
+- Consistent visual design across all pages.
+
+The website must remain simple, focused, responsive, lightweight, and highly user-friendly.
+
+Implement all frontend enhancements directly in my existing Google AI Studio project.
+
+After implementation, report which frontend files were modified and confirm that existing internal functionality has been preserved.
+
+MOST IMPORTANT:
+
+UPGRADE THE FRONTEND DESIGN OF ALL FOUR PAGES.
+
+KEEP THE ENTIRE INTERNAL BUSINESS ANALYTICS ENGINE, DATA, CALCULATIONS, UPLOAD SYSTEM, AND HISTORY FUNCTIONALITY EXACTLY THE SAME.
+
+DO NOT CHANGE ANY OTHER INTERNAL WORKING OF MY APPLICATION.
