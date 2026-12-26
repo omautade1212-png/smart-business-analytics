@@ -40,3 +40,5 @@ To simplify business data analysis by combining Artificial Intelligence and inte
 **Developed by Om Autade**
 
 [GitHub](https://github.com/omautade1212-png) | [Live Demo](https://smart-business-analytics-b78m.vercel.app)
+
+![image alt](https://github.com/omautade1212-png/smart-business-analytics/blob/d535a310fd54accfb98fef6bb58c1beac319f6e8/WhatsApp%20Image%202026-12-26%20at%201.39.29%20AM.jpeg)
